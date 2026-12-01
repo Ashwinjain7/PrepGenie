@@ -1,4 +1,4 @@
-# PrepPilot
+# PrepGenie
 
 AI-powered mock interview platform that conducts personalized technical interviews based on a user's resume and selected job role.
 
